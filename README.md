@@ -14,9 +14,9 @@
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SagarMarthandan&amp;theme=github_dark"/><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SagarMarthandan&amp;theme=github" width="97%" alt="GitHub statistics"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SagarMarthandan&amp;theme=github_dark"/><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SagarMarthandan&amp;theme=github" width="32%" alt="GitHub statistics"/></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SagarMarthandan&amp;theme=github_dark"/><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SagarMarthandan&amp;theme=github" width="97%" alt="GitHub contribution activity"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SagarMarthandan&amp;theme=github_dark"/><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SagarMarthandan&amp;theme=github" width="66%" alt="GitHub contribution activity"/></picture>
 
 </div>
 
