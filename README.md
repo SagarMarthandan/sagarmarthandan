@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header.svg"/><img src="assets/header.svg" alt="Sagar Marthandan"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header.svg"/><img src="assets/header.svg" alt="Sagar Marthandan, Data Engineer at FYTA-gmbh in Berlin"/></picture>
 
 </div>
 
@@ -14,9 +14,9 @@
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SagarMarthandan&show_icons=true&hide_border=true&title_color=ffffff&text_color=ffffff&icon_color=ffffff&bg_color=00000000&theme=transparent"/><img src="https://github-readme-stats.vercel.app/api?username=SagarMarthandan&show_icons=true&hide_border=true&title_color=000000&text_color=000000&icon_color=000000&bg_color=00000000&theme=transparent" width="97%" alt="GitHub statistics"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SagarMarthandan&amp;theme=github_dark"/><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SagarMarthandan&amp;theme=github" width="97%" alt="GitHub statistics"/></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=SagarMarthandan&bg_color=00000000&color=ffffff&line=ffffff&point=ffffff&area_color=ffffff&area=true&hide_border=true&radius=0&custom_title=CONTRIBUTION%20TELEMETRY"/><img src="https://github-readme-activity-graph.vercel.app/graph?username=SagarMarthandan&bg_color=00000000&color=000000&line=000000&point=000000&area_color=000000&area=true&hide_border=true&radius=0&custom_title=CONTRIBUTION%20TELEMETRY" width="97%" alt="GitHub contribution activity"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SagarMarthandan&amp;theme=github_dark"/><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SagarMarthandan&amp;theme=github" width="97%" alt="GitHub contribution activity"/></picture>
 
 </div>
 
@@ -24,7 +24,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/experience.svg"/><img src="assets/experience.svg" alt="Professional experience"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s06.svg"/><img src="assets/s06.svg" alt="06 — education"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/education.svg"/><img src="assets/education.svg" alt="Education"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"/><img src="assets/footer.svg" alt="Current status"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"/><img src="assets/footer.svg" alt="SagarMarthandan · Berlin, Germany"/></picture>
 
 <div align="center">
 

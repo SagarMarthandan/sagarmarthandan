@@ -1,4 +1,4 @@
-<svg viewBox="0 0 1000 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Experience — IBM India Private Ltd, Systems Programmer L2">
+<svg viewBox="0 0 1000 286" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Experience — FYTA-gmbh, Data Engineer. IBM India Private Ltd, Systems Programmer L2">
   <style>
     :root { --bone: #444444; --rule: #C0C0C0; --muted: #888888; --dim: #AAAAAA; --accent: #555555; --ghost: #CCCCCC; --node-bg: #F0F0F0; --core-bg: #E8E8E8; --ink: #000000; --paper: #FFFFFF; }
     @media (prefers-color-scheme: dark) { :root { --bone: #DDDDDD; --rule: #444444; --muted: #777777; --dim: #666666; --accent: #AAAAAA; --ghost: #2A2A2A; --node-bg: #1A1A1A; --core-bg: #222222; --ink: #FFFFFF; --paper: #000000; } }
@@ -15,25 +15,27 @@
     :root { --bone: #FFFFFF; --muted: #FFFFFF; --dim: #FFFFFF; --rule: #FFFFFF; --accent: #FFFFFF; --ghost: #FFFFFF; --node-bg: #000000; --core-bg: #000000; --ink: #FFFFFF; --paper: #000000; }
   </style>
 
-  <line x1="120" y1="10" x2="120" y2="240" stroke="var(--rule)" stroke-width="1" opacity=".4"/>
+  <line x1="120" y1="10" x2="120" y2="276" stroke="var(--rule)" stroke-width="1" opacity=".4"/>
 
   <g class="rise a1">
-    <text class="mono" x="48" y="42" font-size="12" fill="var(--accent)" letter-spacing="2">2014 –</text>
-    <text class="mono" x="48" y="58" font-size="12" fill="var(--accent)" letter-spacing="2">2018</text>
-    <text class="mono" x="136" y="42" font-size="15" fill="var(--bone)">IBM India Private Ltd · Systems Programmer L2 · India</text>
-    <text class="mono" x="136" y="68" font-size="14" fill="var(--muted)">Improved reliability of high-volume, real-time message flows by tuning CICS, Db2, and IBM MQ.</text>
-    <text class="mono" x="136" y="90" font-size="14" fill="var(--muted)">Strengthened data integrity through CICS audits and enhanced monitoring for transaction latency.</text>
-    <text class="mono" x="136" y="112" font-size="14" fill="var(--muted)">Leveraged SMF and MQ Events analytics to drive modernization planning and optimize queuing.</text>
-    <text class="mono" x="136" y="134" font-size="14" fill="var(--muted)">Reduced platform overhead by 15% by automating recurring CICS and MQ operational maintenance.</text>
+    <text class="mono" x="48" y="42" font-size="12" fill="var(--accent)">NOV 2026</text>
+    <text class="mono" x="48" y="58" font-size="12" fill="var(--accent)">PRESENT</text>
+    <text class="mono" x="136" y="42" font-size="15" fill="var(--bone)">FYTA-gmbh · Data Engineer · Berlin, Germany</text>
+    <text class="mono" x="136" y="68" font-size="14" fill="var(--muted)">Started 1 November 2026</text>
   </g>
 
   <g class="rise a2">
-    <text class="mono" x="48" y="182" font-size="12" fill="var(--accent)" letter-spacing="2">STACK</text>
-    <text class="mono" x="136" y="182" font-size="15" fill="var(--bone)">CICS · Db2 · IBM MQ · Linux</text>
+    <text class="mono" x="48" y="102" font-size="12" fill="var(--accent)" letter-spacing="2">2014 –</text>
+    <text class="mono" x="48" y="118" font-size="12" fill="var(--accent)" letter-spacing="2">2018</text>
+    <text class="mono" x="136" y="102" font-size="15" fill="var(--bone)">IBM India Private Ltd · Systems Programmer L2 · India</text>
+    <text class="mono" x="136" y="128" font-size="14" fill="var(--muted)">Improved reliability of high-volume, real-time message flows by tuning CICS, Db2, and IBM MQ.</text>
+    <text class="mono" x="136" y="150" font-size="14" fill="var(--muted)">Strengthened data integrity through CICS audits and enhanced monitoring for transaction latency.</text>
+    <text class="mono" x="136" y="172" font-size="14" fill="var(--muted)">Leveraged SMF and MQ Events analytics to drive modernization planning and optimize queuing.</text>
+    <text class="mono" x="136" y="194" font-size="14" fill="var(--muted)">Reduced platform overhead by 15% by automating recurring CICS and MQ operational maintenance.</text>
   </g>
 
   <g class="rise a3">
-    <text class="mono" x="48" y="216" font-size="12" fill="var(--accent)" letter-spacing="2">ROLES</text>
-    <text class="mono" x="136" y="216" font-size="15" fill="var(--bone)">Systems Programmer L2 → data engineering career pivot (2019–present)</text>
+    <text class="mono" x="48" y="242" font-size="12" fill="var(--accent)" letter-spacing="2">STACK</text>
+    <text class="mono" x="136" y="242" font-size="15" fill="var(--bone)">CICS · Db2 · IBM MQ · Linux</text>
   </g>
 </svg>
